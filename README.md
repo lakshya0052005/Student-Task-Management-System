@@ -132,6 +132,19 @@ Project Name: Student Task Management System
 
 Name: Lakshya Giri
 
-**Project:** Student Task Management System
+Project: Student Task Management System
 
-**Subject:** Software Project Management (SPM)
+Subject: Software Project Management (SPM)
+
+
+14. Future Enhancements
+
+The following features can be added in future versions:
+
+- Student login and authentication.
+- Individual student dashboards.
+- Automated assignment reminders.
+- Real-time task notifications.
+- Team collaboration and file sharing.
+- Progress reports and performance analytics.
+
